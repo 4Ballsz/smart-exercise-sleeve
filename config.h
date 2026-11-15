@@ -1,6 +1,7 @@
 #pragma once
 
 #include <Arduino.h>
+#include <atomic>
 
 // Pinout
 constexpr int PIN_ZOUT = 5;
@@ -63,7 +64,7 @@ inline const char* exerciseName(ExerciseType ex) {
 
 extern ExerciseType g_exercise;
 extern volatile FsmState g_fsmState;
-extern uint32_t g_repCount;
+extern std::atomic<uint32_t> g_repCount;
 extern bool isCalibrated;
 struct KinematicsState;
 extern KinematicsState g_kinematics;
