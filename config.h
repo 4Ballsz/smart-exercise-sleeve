@@ -3,6 +3,14 @@
 #include <Arduino.h>
 #include <atomic>
 
+// Wi-Fi password and Sheets URL live in secrets.h, which git ignores.
+// On a new machine: copy secrets.example.h to secrets.h and fill in your values.
+#if __has_include("secrets.h")
+#include "secrets.h"
+#else
+#error "secrets.h is missing: copy secrets.example.h to secrets.h and fill in your Wi-Fi and Sheets settings"
+#endif
+
 // Pinout
 constexpr int PIN_ZOUT = 5;
 constexpr int PIN_YOUT = 6;
@@ -28,11 +36,11 @@ constexpr int PULSE_OX_STEP = 25;
 // Google Sheets logging
 inline bool ENABLE_GOOGLE_SHEETS_LOGGING = true;
 constexpr uint32_t GOOGLE_SHEETS_INTERVAL_MS = 4000;
-inline const char* GOOGLE_SHEETS_URL = "https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec";
+inline const char* GOOGLE_SHEETS_URL = SECRET_GOOGLE_SHEETS_URL;
 
-// Wi-Fi credentials
-inline const char* WIFI_SSID = "your-wifi-name";
-inline const char* WIFI_PASS = "your-wifi-password";
+// Wi-Fi credentials (from secrets.h)
+inline const char* WIFI_SSID = SECRET_WIFI_SSID;
+inline const char* WIFI_PASS = SECRET_WIFI_PASS;
 
 // SoftAP fallback
 inline const char* AP_SSID = "esp32ap";

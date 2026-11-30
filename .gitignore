@@ -1,2 +1,5 @@
 build/
 ignored/
+
+# Wi-Fi password and Google Sheets URL (copy secrets.example.h to secrets.h)
+secrets.h
