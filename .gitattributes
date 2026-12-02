@@ -1,0 +1,6 @@
+# Store text files with LF line endings in the repo; check out with native endings
+* text=auto
+
+# Binary files
+*.png binary
+*.jpg binary
