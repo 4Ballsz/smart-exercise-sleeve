@@ -4,7 +4,17 @@ A wearable sleeve for older adults that **counts reps, scores exercise form, and
 
 Built for the **ECE 198 first-year design project at the University of Waterloo** (Fall 2026). The course professor selected it to be shared with **CCCare**, a community care organization.
 
-<!-- Add a photo of the sleeve here, e.g. docs/images/sleeve.jpg -->
+<p align="center">
+  <img src="docs/images/sleeve.jpg" alt="The sleeve worn on a forearm, with the OLED showing the arm angle and heart-rate prompt" width="600">
+</p>
+
+## Demo
+
+<p align="center">
+  <img src="docs/images/demo.gif" alt="Live dashboard during a set of bicep curls: the angle graph rises and falls with each curl and the rep count goes from 4 to 5" width="720">
+</p>
+
+The live dashboard during a set of bicep curls. The large wave is the arm angle, rising and falling with each curl, and the rep count goes from 4 to 5. Each completed rep gets its quality score, peak angle, lifting and lowering times, and the heart rate and SpO2 measured during it. On the right, the same data arrives in the Google Sheet.
 
 ## Features
 
